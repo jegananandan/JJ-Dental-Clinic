@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: jj-dental-clinic
+    runtime: node
+    rootDir: backend
+    buildCommand: npm install && cd ../frontend && npm install && npm run build
+    startCommand: npm start
+    envVars:
+      - key: MONGODB_URI
+        sync: false
+        description: Your MongoDB Atlas connection string (use the standard multi-host format)
+      - key: JWT_SECRET
+        generateValue: true
+      - key: NODE_ENV
+        value: production
