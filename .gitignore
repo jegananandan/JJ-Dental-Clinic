@@ -1,0 +1,26 @@
+# Dependency directories
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+
+# Production build directories
+frontend/dist/
+
+# Local databases and logs
+backend/data/*.json
+backend/logs/*.txt
+
+# Environment variables
+.env
+backend/.env
+frontend/.env
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+
+# IDEs and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
